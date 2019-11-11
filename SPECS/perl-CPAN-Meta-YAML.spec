@@ -14,7 +14,7 @@
 
 Name:		perl-CPAN-Meta-YAML
 Version:	0.018
-Release:	1000%{?dist}
+Release:	1001%{?dist}
 Summary:	Read and write a subset of YAML for CPAN Meta files
 License:	GPL+ or Artistic
 URL:		http://search.cpan.org/dist/CPAN-Meta-YAML/
@@ -94,6 +94,9 @@ make test TEST_FILES="xt/*/*.t"
 %{_mandir}/man3/CPAN::Meta::YAML.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.018-1001
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Aug 23 2018 Petr Pisar <ppisar@redhat.com> - 0.018-1000
 - Increase release not to clash with perl-bootstrap:5.24 subpackages
   (bug #1620200)
